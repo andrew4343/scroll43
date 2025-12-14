@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scrolling Header</title>
+<style>
+  body {
+    background-color: transparent; /* transparent for overlay */
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+  }
+
+  .scrolling-header {
+    position: absolute;
+    white-space: nowrap;
+    font-size: 2em;
+    color: #ff0000;
+    animation: scroll 90s linear infinite; /* slower for long text */
+  }
+
+  /* Optional sparkle/glow effect */
+  .scrolling-header span {
+    text-shadow: 0 0 5px #fff, 0 0 10px #ff0, 0 0 15px #f0f, 0 0 20px #0ff;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+</style>
+</head>
+<body>
+<div class="scrolling-header">
+  <span>🎄🎉🛷 You are watching Live from Brownwood Paddock Square in The Villages, Florida! 🎁✨ This is Scooter's Christmas Pajama Bash from 4-9pm! 🎶❄️🎅🎁🍪🎶 Cookies, Hot Cocoa, Dancing, Photo Booth, Caroling & Prizes! Family fun & Games 🎯🎲🎉 Photo ops & Memories 📸✨🎊🎄 Celebrate the Season with Us! 🎉🎄🛷</span>
+</div>
+</body>
+</html>
